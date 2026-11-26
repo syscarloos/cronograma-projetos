@@ -1,0 +1,19 @@
+@import url('https://fonts.googleapis.com/css2?family=Audiowide&family=Manrope:wght@200..800&family=Unica+One&display=swap');
+
+@import "tailwindcss";
+
+:root {
+    --ink: #14151a;
+
+    background: #f7f7f7;
+    background: radial-gradient(circle, rgba(247, 247, 247, 1) 0%, rgba(217, 217, 217, 1) 50%, rgba(219, 219, 219, 1) 100%);
+
+    color: var(--ink);
+
+    font-family: 'Manrope', sans-serif;
+}
+
+#root,
+body {
+    min-height: 100vh;
+}
