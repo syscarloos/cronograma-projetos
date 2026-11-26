@@ -96,24 +96,7 @@ export default function Schedule({ selectedDate, selectedTag }: IScheduleProps) 
 
   return (
     <>
-      <section>
-        <div
-          style={isDesktop ? gridStyleDesktop : { display: "none" }}
-          className={`hidden mt-16 mb-6 lg:grid grid-cols-[7rem_repeat(${selectedDate.sessions.length},1fr)] gap-3`}
-        >
-          <div className="py-3.5 flex justify-center items-center px-4 border-b border-slate-300">
-            <FaClock size={42} color="#263c5c" />
-          </div>
-          {selectedDate.sessions.map((s) => (
-            <div
-              key={s.id}
-              className="py-3.5 px-4 border-b border-slate-300"
-            >
-              {/*  */}
-            </div>
-          ))}
-        </div>
-
+      <section className="mt-16">
         <div className="grid grid-cols-1 xl:grid-cols-2 gap-8">
           {selectedDate.shifts.map((shift) => {
             const hasProjectsInShift = shift.times.some((time) =>
