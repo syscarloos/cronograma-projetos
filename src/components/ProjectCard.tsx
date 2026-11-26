@@ -15,7 +15,7 @@ export default function ProjectCard({ project, onClick }: IProjectCardProps) {
       <div className=" flex items-center w-full justify-between gap-2 border-b border-gray-200 pb-3">
 
         <div className="flex items-center gap-3">
-          <span className=" text-lg text-shadow-sm text-[#f97316] font-black">{project.session.room}</span>
+          <span className=" text-lg text-[#f97316] font-black">{project.session.room}</span>
           <div className="flex items-center gap-0.5 bg-[#d9f1fb] text-[#065e82] text-[.75rem] font-bold px-2 py-1  rounded-md">
             <MdLocationOn />
             <span className="">{project.location}</span>
