@@ -46,7 +46,7 @@ export default function ProjectModal({ project, onClose }: IProjectModalProps) {
         </div>
         <h3 className="text-[1.75rem] font-bold my-3">{project.title}</h3>
         <p className="text-[#14151aad]">{project.description}</p>
-        <h4 className="font-semibold text-sm mt-5 mb-2 text-[#14151aad]">Apresentação</h4>
+        <h4 className="font-semibold text-sm mt-5 mb-2 text-[#f97316]">Apresentação</h4>
         <ul className="text-sm font-light">
           <li className="flex justify-between py-2.5 border-t border-gray-200">
             <span>Data</span>
@@ -62,7 +62,7 @@ export default function ProjectModal({ project, onClose }: IProjectModalProps) {
           </li>
         </ul>
 
-        <h4 className="font-semibold text-sm mt-5 mb-2 text-[#14151aad]">Equipe</h4>
+        <h4 className="font-semibold text-sm mt-5 mb-2 text-[#f97316]">Estudantes</h4>
         <ul className="text-sm font-light">
           {project.authors.map((author, index) => (
             <li
@@ -74,7 +74,7 @@ export default function ProjectModal({ project, onClose }: IProjectModalProps) {
           ))}
         </ul>
 
-        <h4 className="font-semibold text-sm mt-5 mb-2 text-[#14151aad]">Avaliadores</h4>
+        <h4 className="font-semibold text-sm mt-5 mb-2 text-[#f97316]">Avaliadores</h4>
         <ul className="text-sm font-light">
 
           {Object.entries(project.evaluators).map(([_, values], index) => (
