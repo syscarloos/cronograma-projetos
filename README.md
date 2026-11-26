@@ -58,7 +58,6 @@ cronograma-projetos/
 │   │   ├── Hero.tsx                 # Seção hero com título e CTA
 │   │   ├── ProjectCard.tsx          # Card clicável de projeto
 │   │   ├── Schedule.tsx             # Grade principal de horários
-│   │   └── Schedule2.tsx            # Variação alternativa da grade
 │   ├── data/
 │   │   └── mockDates.ts             # Dados mock: datas e projetos
 │   ├── hooks/
