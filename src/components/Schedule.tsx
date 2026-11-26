@@ -8,9 +8,6 @@ import { useMemo, useState, type CSSProperties } from "react";
 import { useMediaQuery } from "react-responsive"
 import ProjectModal from "./ProjectModal/ProjectModal.tsx"
 
-import { FaClock } from "react-icons/fa";
-
-
 interface IScheduleProps {
   selectedDate: IDateSchedule
   selectedTag: string
