@@ -47,7 +47,7 @@ export default function Schedule({ selectedDate, selectedTag }: IScheduleProps) 
         >
 
           <div
-            className="py-5.5 px-3.5 font-black text-[2rem] border border-[#263c5c] text-center font-[Unica_One] bg-[#263c5c] text-white rounded-xl"
+            className="py-5.5 px-3.5 font-black text-[2rem] border border-[#263c5c] text-center font-[Teko] bg-[#263c5c] text-white rounded-xl"
           >
             {time}
           </div>

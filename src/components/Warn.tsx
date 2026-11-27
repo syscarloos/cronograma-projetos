@@ -5,7 +5,7 @@ interface IWarnProps {
 export default function Warn({ children }: IWarnProps) {
     return (
         <div
-            className="bg-[#4098be] text-white py-2.5 px-4 rounded-lg grid grid-cols-[1.5rem_1fr] items-center gap-2 border border-[#6eb4d7] max-w-250"
+            className="bg-[#ffffff1f] text-white py-4 px-4 rounded-lg border border-[#ffffff4d] max-w-150"
         >
             {children}
         </div>
