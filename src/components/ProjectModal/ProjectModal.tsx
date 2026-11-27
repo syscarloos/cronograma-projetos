@@ -1,4 +1,7 @@
 import type { IProject } from "../../types/schedule.ts"
+import employee1 from "../../assets/employee-1.jpg"
+import employee2 from "../../assets/employee-2.jpg"
+import employee3 from "../../assets/employee-3.jpg"
 
 interface IProjectModalProps {
   project: IProject
@@ -6,6 +9,8 @@ interface IProjectModalProps {
 }
 
 export default function ProjectModal({ project, onClose }: IProjectModalProps) {
+  const evaluatorImages = [employee1, employee2, employee3]
+
   return (
     <div
       onClick={onClose}
@@ -86,7 +91,7 @@ export default function ProjectModal({ project, onClose }: IProjectModalProps) {
               <div className="flex items-center gap-2 mt-2">
                 {value.names.map((name, nameIndex) => (
                   <div key={nameIndex} className="flex items-center gap-2 border border-slate-200 py-1 pl-1 pr-3 rounded-3xl">
-                    <img src={`src/assets/employee-${index+1}.jpg`} alt="" className="w-7 h-7 rounded-full object-cover"/>
+                    <img src={evaluatorImages[index]} alt="" className="w-7 h-7 rounded-full object-cover"/>
                     <span>{name}</span>
                   </div>
                 ))}
