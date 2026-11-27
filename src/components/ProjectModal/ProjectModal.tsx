@@ -77,10 +77,20 @@ export default function ProjectModal({ project, onClose }: IProjectModalProps) {
         <h4 className="font-semibold text-sm mt-5 mb-2 text-[#f97316]">Avaliadores</h4>
         <ul className="text-sm font-light">
 
-          {Object.entries(project.evaluators).map(([_, values], index) => (
-            <li key={index} className="flex justify-between py-2.5 border-t border-gray-200">
-              <span>{values.label}</span>
-              <span className="font-normal">{values.names.join(", ")}</span>
+          {Object.entries(project.evaluators).map(([_, value], index) => (
+            <li key={index}
+              className="flex flex-col justify-between py-2.5 border-t border-gray-200"
+            >
+              <span>{value.label}</span>
+
+              <div className="flex items-center gap-2 mt-2">
+                {value.names.map((name, nameIndex) => (
+                  <div key={nameIndex} className="flex items-center gap-2 border border-slate-200 py-1 pl-1 pr-3 rounded-3xl">
+                    <img src={`src/assets/employee-${index+1}.jpg`} alt="" className="w-7 h-7 rounded-full object-cover"/>
+                    <span>{name}</span>
+                  </div>
+                ))}
+              </div>
             </li>
           ))}
         </ul>
