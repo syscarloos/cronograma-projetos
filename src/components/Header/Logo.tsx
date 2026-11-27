@@ -1,5 +1,3 @@
-import { FaCircleDot } from 'react-icons/fa6'
-
 export default function Logo() {
 	return (
 		<div
@@ -7,17 +5,6 @@ export default function Logo() {
 		>
 			<div>
 				<strong className="text-xl">SENAC - RS</strong>
-
-				<div
-					className="font-extralight text-[.75rem] flex items-center justify-between gap-2"
-				>
-					<p className="tracking-[.125rem]">PD1</p>
-					<FaCircleDot size={6} />
-					<p className="tracking-[.125rem]">PD2</p>
-					<FaCircleDot size={6} />
-					<p className="tracking-[.125rem]">PI</p>
-				</div>
-
 			</div>
 
 		</div>
