@@ -7,9 +7,6 @@ import Warn from "../../components/Warn.tsx"
 import { type IDateSchedule } from "../../types/schedule.ts"
 import { MOCK_DATES } from "../../data/mockDates.ts"
 
-import { FiAlertCircle } from "react-icons/fi";
-import { LuAlarmClock } from "react-icons/lu";
-
 import { useState } from "react"
 
 export default function Home() {
