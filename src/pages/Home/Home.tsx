@@ -1,5 +1,4 @@
 import Header from "../../components/Header/Header.tsx"
-import Hero from "../../pages/Home/Hero.tsx"
 import DateFilter from "../../components/Filters/Date/DateFilter.tsx"
 import TagFilter from "../../components/Filters/Tag/TagFilter.tsx"
 import Schedule from "../../components/Schedule.tsx"
@@ -13,45 +12,37 @@ import { LuAlarmClock } from "react-icons/lu";
 
 import { useState } from "react"
 
-import heroBackground from "../../assets/cinematic_editorial_architectural_and_technological_photograph_in_sophisticated.png"
-
 export default function Home() {
   const [selectedDate, setSelectedDate] = useState<IDateSchedule>(MOCK_DATES[0])
   const [selectedTag, setSelectedTag] = useState<string>("Todos")
 
   return (
     <>
-      <div className="relative min-h-[90vh] flex flex-col justify-between">
-
-        <img
-          src={heroBackground}
-          alt="Ambiente de desenvolvimento e arquitetura"
-          className="absolute inset-0 w-full h-full object-cover -z-20"
-        />
-
-        <div className="absolute inset-0 bg-black/60 -z-10" />
-
-        <Header />
-        <Hero />
-      </div>
+      <Header />
 
       <main>
-        <section
-          id="cronograma"
-          className="bg-linear-to-b bg-[#0d9dd0] from-[#0d9dd0] to-[#042b4b] py-16 px-24 xl:px-6 text-gray-900"
-        >
-          <div className="grid grid-cols-1 xl:grid-cols-2 gap-3 mb-12">
+        <section className="bg-linear-to-b from-[#0a2f4a] to-[#145f87] pb-12">
+          <div className="grid grid-cols-1 xl:grid-cols-[max-content_max-content] justify-center gap-5 mt-16">
             <Warn>
-              <FiAlertCircle size={22} color="#fcd34d" />
-              <p><span className="font-bold">Atenção: </span>os horários podem sofrer alterações.</p>
+              <div>
+                <strong className="text-3xl font-[Teko]">Os horários podem mudar</strong>
+                <p>Por favor, verifique as datas e horários com antecedência.</p>
+              </div>
             </Warn>
             <Warn>
-              <LuAlarmClock size={22} color="#fcd34d" />
-              <p><span className="font-bold">Alunos que irão apresentar: </span>chegar com 15 minutos de antecedência.</p>
+              <div>
+                <strong className="text-3xl font-[Teko] text-[#ffd2b3]">Vai apresentar? Chegue 15 minutos antes</strong>
+                <p>Use este tempo para se organizar e se preparar para a apresentação.</p>
+              </div>
             </Warn>
           </div>
+        </section>
 
-          <h2 className="text-5xl mb-12 font-semibold text-[#f1f5f9] font-[Unica_One] tracking-[1px]">Cronograma de apresentações</h2>
+        <section
+          id="cronograma"
+          className="bg-linear-180 from-[#145f87] to-[#0a2f4a] pb-16 px-24 xl:px-6 text-gray-900"
+        >
+          <h2 className="text-5xl mb-12 font-semibold text-[#f1f5f9] font-[Teko] tracking-[1px]">Cronograma de apresentações</h2>
 
           <div className="flex flex-col justify-between flex-wrap gap-2 w-full">
             <DateFilter
